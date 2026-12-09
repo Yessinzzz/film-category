@@ -13,8 +13,10 @@ function App() {
         <Header />
          <Navbar />
         <Routes>
-           <Route path="/" element={<Home />} />
-           <Route path="*" element={<NotFound />} />
+          <Route path="/films" element={<Films />} />
+          <Route path="/films/:id" element={<FilmDetails />} />
+          <Route path="/" element={<Home />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />
       </BrowserRouter>
