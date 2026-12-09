@@ -1,0 +1,2 @@
+.film-card { border: 1px solid #ddd; border-radius: 8px; padding: 12px; text-align: center; }
+.film-card img { width: 100%; height: 280px; object-fit: cover; border-radius: 6px; }
