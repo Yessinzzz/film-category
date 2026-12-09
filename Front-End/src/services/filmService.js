@@ -1,4 +1,5 @@
-const API_URL = "http://localhost:3000/films";
+
+const API_URL = "http://localhost:3000/movies";
 
 export async function getFilms() {
   const res = await fetch(API_URL);
