@@ -14,6 +14,8 @@ function App() {
          <Navbar />
         <Routes>
           <Route path="/films" element={<Films />} />
+          <Route path="/films/ajouter" element={<AddFilm />} />
+          <Route path="/films/modifier/:id" element={<EditFilm />} />
           <Route path="/films/:id" element={<FilmDetails />} />
           <Route path="/" element={<Home />} />
           <Route path="*" element={<NotFound />} />
